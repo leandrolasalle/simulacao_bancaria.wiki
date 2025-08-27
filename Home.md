@@ -98,14 +98,7 @@ uvicorn main:app --reload
 * Interface Web → [http://127.0.0.1:8000/](http://127.0.0.1:8000)
 * Documentação da API → [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 
----
 
-## 📑 Páginas desta Wiki
-
-* [[Arquitetura do Projeto](https://chatgpt.com/c/Arquitetura)](./Arquitetura)
-* [[Endpoints da API](https://chatgpt.com/c/Endpoints)](./Endpoints)
-* [[Guia de Instalação](https://chatgpt.com/c/Instalacao)](./Instalacao)
-* [[Contribuindo](https://chatgpt.com/c/Contribuindo)](./Contribuindo)
 
 ---
 
