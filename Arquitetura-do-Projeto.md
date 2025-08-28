@@ -99,9 +99,6 @@ Pasta que define as **rotas (endpoints)** da aplicação:
 
 * Contém os ficheiros estáticos:
 
-  * CSS
-  * JavaScript
-  * Imagens
 * Servidos diretamente ao navegador
 
 ---
